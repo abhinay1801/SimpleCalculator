@@ -1,0 +1,75 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0; 
+    font-family: Arial, sans-serif;
+}
+.main
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap:1rem;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-height: auto;
+    max-width: auto;
+    margin: auto;
+    padding: 2rem 2rem;
+    gap:1rem;
+    flex-direction: column;
+    border: 0.1rem solid rgb(160, 156, 156);
+    filter: drop-shadow(2px 2px 1px rgb(160, 156, 156));
+    background-color:rgb(171, 237, 243);
+    border-radius: 1rem;
+}
+button{
+    width:3.4rem;
+    height:3.4rem;
+    border-radius: 40%;
+    border: 0.14rem solid black;
+    font-size: 1.3rem;
+    background-color: rgba(228, 149, 13, 0.4);
+    cursor: pointer;
+    text-align: center;
+}
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:1rem;
+}
+input{
+    padding: 0.5rem 0.9rem;
+    text-align: left;
+    font-size: 1.5rem;
+    border-radius: 1.1rem;
+    background-color: white;
+}
+button:hover{
+    background-color: rgba(217, 217, 217,0.8);
+}
+button:active{
+    background-color: rgba(217, 217, 217,1);
+}
+.operator{
+    background-color: rgba(10, 90, 6, 0.5);
+}
+.operator:hover{
+    background-color: rgba(209, 209, 15,0.8);
+}
+.operator:active{
+    background-color: rgba(209, 209, 15,1);
+}
